@@ -44,7 +44,7 @@ If these directories don't exist already, it would be useful to create them to s
 
 ### Launching the agent
 1. Make the .sh executable. Navigate to its directory in Terminal and enter \
-  ```chmod +x `{YOUR_SCRIPT_NAME}.sh` ```
+  ```chmod +x {YOUR_SCRIPT_NAME}.sh ```
 2. If it's already running, close it with \
   ```launchctl bootout gui/$(id -u)/{YOUR_LABEL} ```
 3. Run it with \
